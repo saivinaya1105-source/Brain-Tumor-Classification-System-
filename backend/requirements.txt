@@ -1,0 +1,12 @@
+fastapi==0.121.3
+uvicorn[standard]==0.34.2
+python-multipart==0.0.20
+pillow==11.2.1
+numpy==2.2.6
+reportlab==4.4.1
+
+# Training / real inference (optional - install only when you have the MRI dataset).
+# The backend detects these at startup and switches from the demo predictor to the
+# trained CNN automatically.
+# torch==2.7.0
+# torchvision==0.22.0
